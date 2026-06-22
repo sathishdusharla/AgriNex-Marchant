@@ -1,0 +1,11 @@
+{
+  "name": "AgriNex-Marchant",
+  "description": "Next-Generation Agricultural Ecosystem for Merchants and Bulk Buyers",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
